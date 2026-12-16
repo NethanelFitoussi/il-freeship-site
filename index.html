@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FreeShip IL — Amazon.com deals with free shipping to Israel</title>
+    <meta
+      name="description"
+      content="FreeShip IL helps shoppers in Israel find Amazon.com products that ship free to Israel. Product picks and alerts via Telegram."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#top">FreeShip IL</a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#telegram">Telegram</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="brand-mark">FreeShip IL</p>
+          <h1>Amazon.com picks that ship free to Israel</h1>
+          <p class="lede">
+            We surface Amazon.com products with free delivery to Israel and
+            share them through a Telegram bot — so you spend less time filtering
+            and more time ordering.
+          </p>
+          <div class="cta-row">
+            <a class="cta" href="#telegram">Get deals on Telegram</a>
+            <a class="cta-secondary" href="#how">How it works</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1600&q=80"
+            alt=""
+            width="1600"
+            height="1067"
+          />
+        </div>
+      </section>
+
+      <section id="how" class="section">
+        <h2>How it works</h2>
+        <p class="section-lede">
+          FreeShip IL is a discovery guide for shoppers in Israel who buy on
+          Amazon.com.
+        </p>
+        <ol class="steps">
+          <li>
+            <strong>Search & filter</strong>
+            <span
+              >We look for Amazon.com listings that are deliverable to Israel
+              with free shipping where available.</span
+            >
+          </li>
+          <li>
+            <strong>Share on Telegram</strong>
+            <span
+              >Eligible picks are posted through our Telegram bot with clear
+              product links.</span
+            >
+          </li>
+          <li>
+            <strong>You decide</strong>
+            <span
+              >Open the Amazon.com page, check price and delivery for your
+              address, then buy if it fits.</span
+            >
+          </li>
+        </ol>
+      </section>
+
+      <section id="telegram" class="section section-alt">
+        <h2>Telegram bot</h2>
+        <p class="section-lede">
+          Message the bot with what you need (for example “wireless earbuds” or
+          “kitchen scale”). It returns matching Amazon.com options aimed at free
+          shipping to Israel.
+        </p>
+        <p class="note">
+          Bot link (update after BotFather):
+          <a id="telegram-link" href="https://t.me/FreeShipILBot"
+            >t.me/FreeShipILBot</a
+          >
+        </p>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>About & contact</h2>
+        <p class="section-lede">
+          FreeShip IL is run by an independent creator helping Israel-based
+          shoppers navigate Amazon.com shipping. For questions about the site or
+          the bot, use the contact details you add below before Amazon review.
+        </p>
+        <p class="note">
+          Contact email:
+          <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+        </p>
+      </section>
+
+      <section class="section disclosure">
+        <h2>Affiliate disclosure</h2>
+        <p>
+          FreeShip IL is a participant in the Amazon Services LLC Associates
+          Program, an affiliate advertising program designed to provide a means
+          for sites to earn advertising fees by advertising and linking to
+          Amazon.com. As an Amazon Associate, we earn from qualifying purchases.
+        </p>
+        <p>
+          Amazon, Amazon.com, and the Amazon logo are trademarks of Amazon.com,
+          Inc. or its affiliates. Product prices and availability are accurate
+          as of the date/time indicated and are subject to change.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> FreeShip IL</p>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = String(
+        new Date().getFullYear()
+      );
+    </script>
+  </body>
+</html>
